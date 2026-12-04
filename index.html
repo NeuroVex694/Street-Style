@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STREET STYLE | Catálogo de Moda Urbana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            line-height: 1.5;
+        }
+
+        /* Header */
+        header {
+            background: #111;
+            border-bottom: 1px solid #222;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 28px;
+            letter-spacing: 2px;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #ff3c00;
+        }
+
+        .search-box {
+            flex: 1;
+            max-width: 500px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px 20px 12px 45px;
+            border-radius: 50px;
+            border: 1px solid #333;
+            background: #1a1a1a;
+            color: #fff;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .search-box input:focus {
+            border-color: #ff3c00;
+            background: #222;
+        }
+
+        .search-box::before {
+            content: "🔍";
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 16px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 50px;
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background: #ff3c00;
+            color: #fff;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1558171813-4c088753af8f?w=1600') center/cover;
+            height: 420px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 64px;
+            letter-spacing: 4px;
+            margin-bottom: 12px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #ccc;
+            max-width: 500px;
+            margin: 0 auto 28px;
+        }
+
+        .btn-primary {
+            background: #ff3c00;
+            color: white;
+            border: none;
+            padding: 14px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: #e63500;
+            transform: translateY(-2px);
+        }
+
+        /* Categories */
+        .categories {
+            max-width: 1400px;
+            margin: 50px auto 30px;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .category-card {
+            background: #161616;
+            border: 1px solid #222;
+            border-radius: 16px;
+            padding: 28px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            border-color: #ff3c00;
+            transform: translateY(-4px);
+        }
+
+        .category-card .icon {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .category-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        /* Products */
+        .section {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 28px;
+        }
+
+        .section-header h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .product-card {
+            background: #161616;
+            border: 1px solid #222;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            border-color: #333;
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            background: #222;
+        }
+
+        .product-info {
+            padding: 18px;
+        }
+
+        .product-brand {
+            font-size: 12px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .product-name {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: 700;
+            color: #ff3c00;
+        }
+
+        .store {
+            font-size: 13px;
+            color: #aaa;
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            border-top: 1px solid #222;
+            padding: 40px 24px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        footer p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .categories {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .hero-content h1 {
+                font-size: 42px;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .categories {
+                grid-template-columns: 1fr 1fr;
+            }
+            .hero {
+                height: 340px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">STREET<span>STYLE</span></a>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Buscar ropa, tenis, gorras, hoodies...">
+            </div>
+
+            <div class="nav-links">
+                <a href="#" class="active">Inicio</a>
+                <a href="#ropa">Ropa</a>
+                <a href="#tenis">Tenis</a>
+                <a href="#gorras">Gorras</a>
+                <a href="#hoodies">Hoodies</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>STREET STYLE</h1>
+            <p>Encuentra la mejor ropa urbana, compara precios y descubre dónde comprarla.</p>
+            <button class="btn-primary">Explorar catálogo</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <div class="categories">
+        <div class="category-card">
+            <div class="icon">👕</div>
+            <h3>Ropa</h3>
+        </div>
+        <div class="category-card">
+            <div class="icon">👟</div>
+            <h3>Tenis</h3>
+        </div>
+        <div class="category-card">
+            <div class="icon">🧢</div>
+            <h3>Gorras</h3>
+        </div>
+        <div class="category-card">
+            <div class="icon">🧥</div>
+            <h3>Hoodies</h3>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="section" id="productos">
+        <div class="section-header">
+            <h2>Productos Destacados</h2>
+        </div>
+
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500" alt="Hoodie Negro" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">Nike</div>
+                    <div class="product-name">Hoodie Tech Fleece Negro</div>
+                    <div class="product-price">
+                        <span class="price">$1,899</span>
+                        <span class="store">Nike Store</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Tenis Rojos" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">Nike</div>
+                    <div class="product-name">Air Force 1 '07 Red</div>
+                    <div class="product-price">
+                        <span class="price">$2,499</span>
+                        <span class="store">Footlocker</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Gorra" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">New Era</div>
+                    <div class="product-name">9FIFTY Snapback Black</div>
+                    <div class="product-price">
+                        <span class="price">$649</span>
+                        <span class="store">New Era</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500" alt="Camiseta" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">Adidas</div>
+                    <div class="product-name">Camiseta Oversized Essential</div>
+                    <div class="product-price">
+                        <span class="price">$799</span>
+                        <span class="store">Adidas</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500" alt="Tenis Blancos" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">Adidas</div>
+                    <div class="product-name">Samba OG White</div>
+                    <div class="product-price">
+                        <span class="price">$2,299</span>
+                        <span class="store">Adidas</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&sat=-100" alt="Hoodie Gris" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">Champion</div>
+                    <div class="product-name">Reverse Weave Hoodie</div>
+                    <div class="product-price">
+                        <span class="price">$1,599</span>
+                        <span class="store">Champion</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1521369909029-2afed882baee?w=500" alt="Gorra Blanca" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">Nike</div>
+                    <div class="product-name">Legacy91 Cap</div>
+                    <div class="product-price">
+                        <span class="price">$549</span>
+                        <span class="store">Nike Store</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=500" alt="Sudadera" class="product-img">
+                <div class="product-info">
+                    <div class="product-brand">Stüssy</div>
+                    <div class="product-name">Basic Logo Crewneck</div>
+                    <div class="product-price">
+                        <span class="price">$1,899</span>
+                        <span class="store">Stüssy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 STREET STYLE — Catálogo de moda urbana</p>
+    </footer>
+
+</body>
+</html>
