@@ -123,3 +123,19 @@ footer p { color: #777; font-size: 14px; }
     font-size: 14px;
     text-align: right;
 }
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  padding: 12px;
+}
+mages/
+├── nike-hoodie.jpg image: "./images/nike-hoodie.jpg",
+├── adidas-hoodie.jpg image: "./images/adidas-hoodie.jpg",
+├── new-era-cap.jpg image: "./images/new-era-cap.jpg",
+├── nike-air-force.jpg image: "./images/nike-air-force.jpg",
+├── puma-shirt.jpg image: "./images/puma-shirt.jpg",
+├── adidas-superstar.jpg image: "./images/adidas-superstar.jpg",
+├── new-era-cap-blue.jpg image: "./images/new-era-cap-blue.jpg",
+└── nike-shirt.jpg image: "./images/nike-shirt.jpg",
