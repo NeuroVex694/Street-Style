@@ -1,8 +1,8 @@
 
+
 const products = [
   {
     id: 1,
-   {
     brand: "Nike",
     name: "Sudadera Nike Sportswear",
     category: "hoodies",
@@ -10,7 +10,7 @@ const products = [
     store: "Tienda por verificar",
     image: "./images/nike-hoodie.jpg",
     isDemo: true
-},
+  },
   {
     id: 2,
     brand: "Adidas",
@@ -38,7 +38,7 @@ const products = [
     category: "sneakers",
     price: "Precio por verificar",
     store: "Tienda por verificar",
-    image: "./images/nike-hoodie.jpg",
+    image: "",
     isDemo: true
   },
   {
@@ -109,7 +109,6 @@ function renderProducts() {
   if (!productsGrid) return;
 
   const filteredProducts = getFilteredProducts();
-
   productsGrid.innerHTML = "";
 
   if (filteredProducts.length === 0) {
@@ -126,12 +125,21 @@ function renderProducts() {
 
       card.innerHTML = `
         <div class="product-image-wrap">
-          <div class="image-fallback is-visible">
-            <span class="image-fallback-icon">✦</span>
-            <span class="image-fallback-text">
-              Imagen próximamente
-            </span>
-          </div>
+          ${
+            product.image
+              ? `<img
+                  src="${product.image}"
+                  alt="${product.name}"
+                  class="product-image"
+                  loading="lazy"
+                >`
+              : `<div class="image-fallback is-visible">
+                  <span class="image-fallback-icon">✦</span>
+                  <span class="image-fallback-text">
+                    Imagen próximamente
+                  </span>
+                </div>`
+          }
         </div>
 
         <div class="product-info">
@@ -147,34 +155,18 @@ function renderProducts() {
             <span class="store">${product.store}</span>
           </div>
 
-          <div class="product-image-wrap">
-  ${
-    product.image
-      ? `<img
-          src="${product.image}"
-          alt="${product.name}"
-          class="product-image"
-          loading="lazy"
-        >`
-      : `<div class="image-fallback is-visible">
-          <span class="image-fallback-icon">✦</span>
-          <span class="image-fallback-text">Imagen próximamente</span>
-        </div>`
-  }
-</div>
-            <button
-              class="store-toggle"
-              type="button"
-              aria-expanded="false"
-            >
-              Consultar dónde comprar
-            </button>
+          <button
+            class="store-toggle"
+            type="button"
+            aria-expanded="false"
+          >
+            Consultar dónde comprar
+          </button>
 
-            <p class="store-note" hidden>
-              Esta es una ficha de demostración.
-              Todavía no hay una tienda ni un enlace de compra verificados.
-            </p>
-          </div>
+          <p class="store-note" hidden>
+            Esta es una ficha de demostración.
+            Todavía no hay una tienda ni un enlace de compra verificados.
+          </p>
         </div>
       `;
 
