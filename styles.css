@@ -110,3 +110,16 @@ footer p { color: #777; font-size: 14px; }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+/* Ajustes de categorías y contador */
+.category-card h3 {
+    display: block;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+#catalog-status {
+    min-height: 24px;
+    color: #aaa;
+    font-size: 14px;
+    text-align: right;
+}
