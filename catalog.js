@@ -28,7 +28,7 @@ const products = [
     category: "caps",
     price: "Precio por verificar",
     store: "Tienda por verificar",
-    image: "",
+    image: "./images/new-era-cap.jpg",
     isDemo: true
   },
   {
