@@ -146,7 +146,21 @@ function renderProducts() {
             <span class="store">${product.store}</span>
           </div>
 
-          <div class="store-details">
+          <div class="product-image-wrap">
+  ${
+    product.image
+      ? `<img
+          src="${product.image}"
+          alt="${product.name}"
+          class="product-image"
+          loading="lazy"
+        >`
+      : `<div class="image-fallback is-visible">
+          <span class="image-fallback-icon">✦</span>
+          <span class="image-fallback-text">Imagen próximamente</span>
+        </div>`
+  }
+</div>
             <button
               class="store-toggle"
               type="button"
