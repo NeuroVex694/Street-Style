@@ -3,7 +3,7 @@ const products = [
   {
     id: 1,
     brand: "Nike",
-    name: "Sudadera Nike Sportswear",
+    name: "Sudadera Nike Sportswear", image: "./images/nike-hoodie.jpg",
     category: "hoodies",
     price: "Precio por verificar",
     store: "Tienda por verificar",
