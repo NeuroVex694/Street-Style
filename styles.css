@@ -35,6 +35,21 @@ header { background: #111; border-bottom: 1px solid #222; position: sticky; top:
 .category-card { appearance: none; width: 100%; min-height: 112px; background: #161616; border: 1px solid #222; border-radius: 16px; padding: 22px 16px; text-align: center; cursor: pointer; transition: border-color .2s, transform .2s, background .2s; }
 .category-card:hover, .category-card[aria-pressed="true"] { border-color: #ff3c00; background: #1c1715; transform: translateY(-3px); }
 .category-card .icon { display: block; font-size: 32px; margin-bottom: 8px; }
+/* Imágenes de productos */
+.product-image-wrap {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  padding: 12px;
+}
 .category-title { display: block; font-size: 17px; font-weight: 600; }
 
 /* Products */
