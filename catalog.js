@@ -37,7 +37,7 @@ const products = [
     category: "sneakers",
     price: "Precio por verificar",
     store: "Tienda por verificar",
-    image: "",
+    image: "./images/nike-hoodie.jpg",
     isDemo: true
   },
   {
