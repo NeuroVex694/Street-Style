@@ -14,11 +14,11 @@ const products = [
   {
     id: 2,
     brand: "Adidas",
-    name: "Sudadera Adidas Originals",
+    name: "Sudadera Adidas Originals", 
     category: "hoodies",
     price: "Precio por verificar",
     store: "Tienda por verificar",
-    image: "",
+    image: "./images/adidas-hoodie.jpg",
     isDemo: true
   },
   {
