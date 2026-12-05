@@ -48,7 +48,7 @@ const products = [
     category: "clothing",
     price: "Precio por verificar",
     store: "Tienda por verificar",
-    image: "",
+    image: "./images/puma-shirt.jpg",
     isDemo: true
   },
   {
