@@ -58,7 +58,7 @@ const products = [
     category: "sneakers",
     price: "Precio por verificar",
     store: "Tienda por verificar",
-    image: "",
+   image: "./images/adidas-superstar.jpg",
     isDemo: true
   },
   {
