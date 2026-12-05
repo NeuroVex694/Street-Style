@@ -78,7 +78,7 @@ const products = [
     category: "clothing",
     price: "Precio por verificar",
     store: "Tienda por verificar",
-    image: "./images/nike-shirt.jpg",
+     image: "./images/nike-shirt.jpg",
     isDemo: true
   }
 ];
