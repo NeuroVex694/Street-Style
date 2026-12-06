@@ -72,7 +72,7 @@ const products = [
     brand: "New Era",
     name: "Gorra New Era 9FORTY",
     category: "caps",
-    price: "Precio por verificar",
+    price: "$799 MXN",
     store: "New Era",
     productUrl: "https://www.newera.mx/collections/gorras-sultanes-de-monterrey",
     image: "./images/new-era-cap-blue.jpg",
