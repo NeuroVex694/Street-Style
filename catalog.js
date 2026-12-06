@@ -18,7 +18,8 @@ const products = [
     name: "Sudadera Adidas Originals", 
     category: "hoodies",
     price: "Precio por verificar",
-    store: "Tienda por verificar",
+    store: "adidas",
+    productUrl: "https://www.adidas.com/us/essentials-feelcozy-fleece-hoodie/JE3809.html",
     image: "./images/adidas-hoodie.jpg",
     isDemo: true
   },
