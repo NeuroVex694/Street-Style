@@ -83,7 +83,7 @@ const products = [
     brand: "Nike",
     name: "Playera Nike Sportswear",
     category: "clothing",
-    price: "Precio por verificar",
+    price: "$799 MXN",
     store: "Nike",
     productUrl: "https://www.nike.com/mx/t/playera-dri-fit-para-hombre-nike-p4J6KmqV",
     image: "./images/nike-shirt.jpg",
