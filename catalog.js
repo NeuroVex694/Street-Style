@@ -184,6 +184,9 @@ if (product.productUrl) {
   toggle.textContent = "Enlace no disponible";
   toggle.disabled = true;
 }
+
+productsGrid.appendChild(card);
+});
     });
   }
 
