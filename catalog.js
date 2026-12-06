@@ -50,7 +50,7 @@ const products = [
     brand: "Puma",
     name: "Playera Puma",
     category: "clothing",
-    price: "Precio por verificar",
+    price: "$239.40 MXN",
     store: "Puma",
     productUrl: "https://mx.puma.com/mx/en/pd/essentials-no.-1-logo-tee-men/682532.html",
     image: "./images/puma-shirt.jpg",
