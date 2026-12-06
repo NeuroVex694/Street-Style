@@ -6,7 +6,7 @@ const products = [
     brand: "Nike",
     name: "Sudadera Nike Sportswear",
     category: "hoodies",
-    price: "Precio por verificar",
+    price: "$949 MXN",
     store: "Nike",
     productUrl: "https://www.nike.com/t/sportswear-club-fleece-pullover-hoodie-Gw4Nwq/BV2654-100",
     image: "./images/nike-hoodie.jpg",
