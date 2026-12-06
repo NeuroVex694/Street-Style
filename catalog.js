@@ -174,7 +174,6 @@ function renderProducts() {
       `;
 
      const toggle = card.querySelector(".store-toggle");
-     const toggle = card.querySelector(".store-toggle");
 
 if (product.productUrl) {
   toggle.textContent = `Comprar en ${product.store}`;
