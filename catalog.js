@@ -61,7 +61,7 @@ const products = [
     brand: "Adidas",
     name: "Tenis Adidas Originals",
     category: "sneakers",
-    price: "Precio por verificar",
+    price: "$949 MXN",
     store: "adidas",
     productUrl: "https://www.adidas.mx/tenis-superstar/EG4958.html",
     image: "./images/adidas-superstar.jpg",
