@@ -51,7 +51,8 @@ const products = [
     name: "Playera Puma",
     category: "clothing",
     price: "Precio por verificar",
-    store: "Tienda por verificar",
+    store: "Puma",
+    productUrl: "https://mx.puma.com/mx/en/pd/essentials-no.-1-logo-tee-men/682532.html",
     image: "./images/puma-shirt.jpg",
     isDemo: true
   },
