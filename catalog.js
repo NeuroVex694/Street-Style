@@ -17,7 +17,7 @@ const products = [
     brand: "Adidas",
     name: "Sudadera Adidas Originals", 
     category: "hoodies",
-    price: "Precio por verificar",
+    price: "$699 MXN",
     store: "adidas",
     productUrl: "https://www.adidas.com/us/essentials-feelcozy-fleece-hoodie/JE3809.html",
     image: "./images/adidas-hoodie.jpg",
