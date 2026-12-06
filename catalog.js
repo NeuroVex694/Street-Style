@@ -28,7 +28,7 @@ const products = [
     brand: "New Era",
     name: "Gorra New Era",
     category: "caps",
-    price: "Precio por verificar",
+    price: "$279 MXN",
     store: "New Era",
     productUrl: "https://neweracap.pe/mlb/5112-18542-gorra-59fifty-mlb-new-york-yankees-floral-pack-beige-60916322.html",
     image: "./images/new-era-cap.jpg",
