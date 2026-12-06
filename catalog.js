@@ -62,7 +62,8 @@ const products = [
     name: "Tenis Adidas Originals",
     category: "sneakers",
     price: "Precio por verificar",
-    store: "Tienda por verificar",
+    store: "adidas",
+    productUrl: "https://www.adidas.mx/tenis-superstar/EG4958.html",
     image: "./images/adidas-superstar.jpg",
     isDemo: true
   },
