@@ -73,7 +73,8 @@ const products = [
     name: "Gorra New Era 9FORTY",
     category: "caps",
     price: "Precio por verificar",
-    store: "Tienda por verificar",
+    store: "New Era",
+    productUrl: "https://www.newera.mx/collections/gorras-sultanes-de-monterrey",
     image: "./images/new-era-cap-blue.jpg",
     isDemo: true
   },
