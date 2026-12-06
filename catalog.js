@@ -151,9 +151,7 @@ function renderProducts() {
         </div>
 
         <div class="product-info">
-          <span class="product-demo-label">
-            Producto de demostración
-          </span>
+        
 
           <p class="product-brand">${product.brand}</p>
           <h3 class="product-name">${product.name}</h3>
@@ -171,10 +169,7 @@ function renderProducts() {
             Consultar dónde comprar
           </button>
 
-          <p class="store-note" hidden>
-            Esta es una ficha de demostración.
-            Todavía no hay una tienda ni un enlace de compra verificados.
-          </p>
+          
         </div>
       `;
 
