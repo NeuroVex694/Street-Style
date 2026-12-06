@@ -84,7 +84,8 @@ const products = [
     name: "Playera Nike Sportswear",
     category: "clothing",
     price: "Precio por verificar",
-    store: "Tienda por verificar",
+    store: "Nike",
+    productUrl: "https://www.nike.com/mx/t/playera-dri-fit-para-hombre-nike-p4J6KmqV",
     image: "./images/nike-shirt.jpg",
     isDemo: true
   }
