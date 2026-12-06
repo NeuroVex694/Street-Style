@@ -29,7 +29,8 @@ const products = [
     name: "Gorra New Era",
     category: "caps",
     price: "Precio por verificar",
-    store: "Tienda por verificar",
+    store: "New Era",
+    productUrl: "https://neweracap.pe/mlb/5112-18542-gorra-59fifty-mlb-new-york-yankees-floral-pack-beige-60916322.html",
     image: "./images/new-era-cap.jpg",
     isDemo: true
   },
