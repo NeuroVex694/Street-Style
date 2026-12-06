@@ -1,15 +1,17 @@
 
 
 const products = [
- id: 1,
-brand: "Nike",
-name: "Sudadera Nike Sportswear",
-category: "hoodies",
-price: "Precio por verificar",
-store: "Nike",
-productUrl: "https://www.nike.com/t/sportswear-club-fleece-pullover-hoodie-Gw4Nwq/BV2654-100",
-image: "./images/nike-hoodie.jpg",
-isDemo: true
+  {
+    id: 1,
+    brand: "Nike",
+    name: "Sudadera Nike Sportswear",
+    category: "hoodies",
+    price: "Precio por verificar",
+    store: "Nike",
+    productUrl: "https://www.nike.com/t/sportswear-club-fleece-pullover-hoodie-Gw4Nwq/BV2654-100",
+    image: "./images/nike-hoodie.jpg",
+    isDemo: true
+  },
   {
     id: 2,
     brand: "Adidas",
