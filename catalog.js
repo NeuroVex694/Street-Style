@@ -40,7 +40,8 @@ const products = [
     name: "Tenis Nike Air",
     category: "sneakers",
     price: "Precio por verificar",
-    store: "Tienda por verificar",
+    store: "Nike",
+    productUrl: "https://www.nike.com/us/es/t/tenis-para-hombre-nike-air-force-1-07-DZejrQoC",
     image: "./images/nike-air-force.jpg",
     isDemo: true
   },
