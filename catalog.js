@@ -171,14 +171,21 @@ function renderProducts() {
         </div>
       `;
 
-      const toggle = card.querySelector(".store-toggle");
-      const note = card.querySelector(".store-note");
+     const toggle = card.querySelector(".store-toggle");
+     const note = card.querySelector(".store-note");
 
-      toggle.addEventListener("click", () => {
-        const isOpen = toggle.getAttribute("aria-expanded") === "true";
-        toggle.setAttribute("aria-expanded", String(!isOpen));
-        note.hidden = isOpen;
-      });
+     if (product.productUrl) {
+     toggle.textContent = `Comprar en ${product.store}`;
+     toggle.addEventListener("click", () => {
+     window.open(product.productUrl, "_blank", "noopener,noreferrer");
+     });
+    } else {
+    toggle.addEventListener("click", () => {
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    note.hidden = isOpen;
+    });
+    }
 
       productsGrid.appendChild(card);
     });
