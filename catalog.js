@@ -39,7 +39,7 @@ const products = [
     brand: "Nike",
     name: "Tenis Nike Air",
     category: "sneakers",
-    price: "Precio por verificar",
+    price: "$2,899 MXN",
     store: "Nike",
     productUrl: "https://www.nike.com/us/es/t/tenis-para-hombre-nike-air-force-1-07-DZejrQoC",
     image: "./images/nike-air-force.jpg",
