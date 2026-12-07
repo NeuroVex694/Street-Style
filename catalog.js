@@ -186,7 +186,6 @@ if (product.productUrl) {
 }
 
 productsGrid.appendChild(card);
-});
     });
   }
 
